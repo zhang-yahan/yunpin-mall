@@ -1,0 +1,17 @@
+{
+  "name": "yunpin-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "云品优选 - Node.js + SQLite migration of the original PHP site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "bcryptjs": "^2.4.3",
+    "sql.js": "^1.13.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
